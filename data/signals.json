@@ -1,0 +1,87 @@
+[
+  {
+    "date": "2026-03-28",
+    "signals": [
+      {
+        "id": "1",
+        "category": "AI",
+        "title": "Anthropic ships Claude 4 Opus with native computer use and 1M token context",
+        "why": "Claude 4 Opus sets a new baseline for agentic AI — it navigates browsers, writes and executes code, and maintains coherence across 1 million tokens without degradation. Third-party evals put it 18% ahead of GPT-5 on complex multi-step reasoning tasks, and Anthropic cut pricing 20% versus Opus 3.",
+        "action": "Update production integrations to claude-opus-4-20260301 — the API is backwards compatible and cheaper. Start with your highest-volume, most context-heavy pipelines first.",
+        "source": "Anthropic",
+        "sourceUrl": "https://anthropic.com",
+        "time": "09:15"
+      },
+      {
+        "id": "2",
+        "category": "INFRASTRUCTURE",
+        "title": "AWS announces Trainium3: 40% cheaper AI training than H100, available now",
+        "why": "Amazon's third-generation AI training chip hits price-performance parity with NVIDIA for transformer workloads. With spot pricing, fine-tuning a 70B model now costs under $400 — removing the last significant cost barrier for mid-size companies building custom models.",
+        "action": "Run a parallel training job on Trainium3 this sprint to benchmark your specific workload before your next AWS contract renewal.",
+        "source": "AWS re:Inforce",
+        "sourceUrl": "https://aws.amazon.com",
+        "time": "11:30"
+      },
+      {
+        "id": "3",
+        "category": "DEV TOOLS",
+        "title": "GitHub Copilot's autonomous PR mode is now generally available",
+        "why": "Copilot's agent mode closes the full loop: give it a GitHub issue, it writes the fix, runs your test suite, and opens a PR for human review. Early access teams reported 38% faster cycle times on well-specified bugs. The bottleneck is now code review, not code writing.",
+        "action": "Enable Copilot agent mode on your lowest-risk repo today and route first-pass bug fixes through it this sprint — the ROI benchmark is immediate.",
+        "source": "GitHub Blog",
+        "sourceUrl": "https://github.blog",
+        "time": "14:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-27",
+    "signals": [
+      {
+        "id": "4",
+        "category": "AI",
+        "title": "OpenAI's GPT-5.4 mini matches GPT-4o on benchmarks at 10× lower cost",
+        "why": "GPT-5.4 mini is the first frontier-class reasoning model in a budget tier. With 128K context and tool-use capabilities matching last year's flagship, the cost-performance curve just shifted. Most production workloads don't need flagship models — and now they don't have to pay for them.",
+        "action": "Audit your OpenAI spend line by line. Any non-reasoning, non-real-time workload — classification, summarization, extraction — can likely migrate to gpt-5.4-mini today and cut costs 80%.",
+        "source": "OpenAI",
+        "sourceUrl": "https://openai.com",
+        "time": "10:45"
+      },
+      {
+        "id": "5",
+        "category": "FUNDING",
+        "title": "xAI raises $6B at $120B valuation to build Colossus 2 — a 1M GPU cluster",
+        "why": "If completed, Colossus 2 would exceed the combined AI capacity of AWS, Azure, and Google Cloud today. The race for compute dominance is concentrating fast — and whoever controls the largest training runs controls the frontier. This signals that the next generation of models will require compute orders of magnitude beyond current scale.",
+        "action": "If your AI roadmap depends on commoditized frontier inference in 2027+, lock in capacity agreements now. Availability windows for H100/H200 contracts are tightening through Q3.",
+        "source": "The Information",
+        "sourceUrl": "https://theinformation.com",
+        "time": "16:20"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-26",
+    "signals": [
+      {
+        "id": "6",
+        "category": "AI",
+        "title": "Google integrates Gemini 2.5 Pro into all Workspace apps — 500M users affected",
+        "why": "This is the largest single AI deployment in history by user count. Gemini is now the default writing, summarization, and coding assistant for half a billion enterprise and consumer users — without any opt-in. It reshapes what 'AI-native' means for productivity software and raises the floor for any tool competing in this space.",
+        "action": "If you sell productivity, document, or communication software, define your Gemini coexistence strategy this quarter. You need a clear answer to 'why not just use Workspace' by Q2.",
+        "source": "Google I/O Extended",
+        "sourceUrl": "https://workspace.google.com",
+        "time": "09:00"
+      },
+      {
+        "id": "7",
+        "category": "POLICY",
+        "title": "EU AI Act enforcement begins April 1 — GPAI providers face €15M fines",
+        "why": "The EU's general-purpose AI model compliance window closes March 31. Providers must now publish capability evaluations, training data summaries, and incident response procedures. Non-compliance starts at €15M or 3% of global revenue, whichever is higher. OpenAI and Anthropic have filed; dozens of EU-based AI startups have not.",
+        "action": "Verify your AI providers' GPAI compliance status before April 1. Update your own AI usage policies to reference compliant providers — this is now a procurement and legal requirement for enterprise contracts in the EU.",
+        "source": "EU AI Office",
+        "sourceUrl": "https://digital-strategy.ec.europa.eu",
+        "time": "12:00"
+      }
+    ]
+  }
+]

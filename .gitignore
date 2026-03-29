@@ -1,0 +1,14 @@
+# Vercel
+.vercel
+
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Env files
+.env*.local
+.env
